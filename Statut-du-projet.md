@@ -5,9 +5,9 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | Composant | Version |
 | --- | --- |
 | Site | 0.0.4 |
-| Extension Jade Studio pour Chrome | 0.0.9 |
-| Module Groupes Facebook | 0.0.8 |
-| Module Liaison Facebook | 0.0.1 |
+| Extension Jade Studio pour Chrome | 0.0.14 |
+| Module Groupes Facebook | 0.0.10 |
+| Module Liaison Facebook | 0.0.6 |
 
 ## Où en sont les sites
 
@@ -33,6 +33,8 @@ Une version de développement peut changer ou être temporairement indisponible.
 ## Disponible, essai réel à compléter
 
 La recherche de [[Groupes Facebook|Groupes-Facebook]], la réserve, les paliers et la note globale sont offerts sur dev. Ils ont été vérifiés par simulation. Un scan complet sur Facebook reste à valider.
+
+Le [changement de profil Facebook](Groupes-Facebook) depuis Liaison est offert avec l’extension 0.0.14. Il a été testé par simulation. L’affichage des boutons a été vérifié en réel, mais un changement de profil réel reste à valider.
 
 ## Maquettes et aperçus
 

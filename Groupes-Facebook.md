@@ -2,9 +2,9 @@ Cet outil de l’[[espace membre|Espace-membre]] recherche des groupes par mot-c
 
 | Composant | Version |
 | --- | --- |
-| Extension Jade Studio | [0.0.9](https://dev.jade-studio.ca/Jade-Studio-0.0.9.zip) |
-| Module Groupes Facebook | 0.0.8 |
-| Module Liaison Facebook | 0.0.1 |
+| Extension Jade Studio | [0.0.14](https://dev.jade-studio.ca/Jade-Studio-0.0.14.zip) |
+| Module Groupes Facebook | 0.0.10 |
+| Module Liaison Facebook | 0.0.6 |
 
 > [!IMPORTANT]
 > Le scan a été vérifié avec des simulations. Un essai réel complet sur Facebook reste à faire. Vérifiez les groupes importés avant de les utiliser.
@@ -13,10 +13,28 @@ Cet outil de l’[[espace membre|Espace-membre]] recherche des groupes par mot-c
 
 Il faut Chrome 106 ou plus récent, sur ordinateur.
 
-1. Téléchargez [Jade-Studio-0.0.9.zip](https://dev.jade-studio.ca/Jade-Studio-0.0.9.zip) et décompressez-le dans un dossier que vous conserverez.
+1. Téléchargez [Jade-Studio-0.0.14.zip](https://dev.jade-studio.ca/Jade-Studio-0.0.14.zip) et décompressez-le dans un dossier que vous conserverez.
 2. Ouvrez `chrome://extensions` et activez le **Mode développeur**.
 3. Cliquez sur **Charger l’extension non empaquetée** et choisissez le dossier.
 4. Rechargez l’espace membre. L’indicateur en haut à droite doit afficher « Facebook détecté » lorsque vous êtes connecté à Facebook.
+
+Pour une mise à jour, remplacez le contenu du dossier, actualisez l’extension dans `chrome://extensions`, puis rechargez l’espace membre.
+
+## Vérifier la liaison et changer de profil
+
+Le bouton **Facebook** en haut de l’espace membre ouvre **Liaison Facebook**. Vous y voyez l’état de la session, vos profils et vos Pages, ainsi que les derniers événements de la session Chrome.
+
+1. Attendez la fin de la lecture des profils et des Pages.
+2. Cliquez sur le nom à utiliser. Le profil déjà actif n’est pas cliquable.
+3. Laissez ouverte la fenêtre Facebook temporaire. Elle sélectionne le profil, puis se ferme.
+4. Attendez la relecture. Le repère **Actif** indique le profil confirmé par Facebook.
+
+![Schéma de la fenêtre Liaison Facebook avec un profil actif, deux Pages fictives et les quatre étapes du changement](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-liaison.svg)
+
+Le changement est bloqué pendant un scan, si deux profils portent le même nom ou si le profil actif n’est pas reconnu. Si « Changement non confirmé » s’affiche, cliquez sur **Actualiser** et vérifiez le profil actif.
+
+> [!IMPORTANT]
+> Le changement s’applique à votre session Facebook dans ce navigateur. Il a été testé par simulation. En conditions réelles, seul l’affichage des boutons a été vérifié, sans changer de profil.
 
 ## Lancer une recherche
 
@@ -33,6 +51,8 @@ Il faut Chrome 106 ou plus récent, sur ordinateur.
 **Arrêter et importer** termine la recherche et garde les groupes déjà retenus.
 
 La limite est un maximum. La recherche peut s’arrêter plus tôt si les résultats sont épuisés, si la liste n’avance plus depuis 75 secondes, si Facebook attend une réponse depuis 2 minutes ou après 30 minutes.
+
+Le scan s’arrête aussi s’il détecte un autre profil Facebook. Si la session n’est plus lisible, il se met en pause pendant 2 minutes au plus et reprend seulement si le même profil est reconnu.
 
 ## Lire le tableau
 

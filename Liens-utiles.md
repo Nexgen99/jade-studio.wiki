@@ -11,7 +11,7 @@
 
 ## Extension Chrome
 
-- [Télécharger l’extension Jade Studio 0.0.9](https://dev.jade-studio.ca/Jade-Studio-0.0.9.zip)
+- [Télécharger l’extension Jade Studio 0.0.14](https://dev.jade-studio.ca/Jade-Studio-0.0.14.zip)
 - [[Installer l’extension|Groupes-Facebook]]
 
 ## Dépôt GitHub

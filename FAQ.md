@@ -80,6 +80,12 @@ Installez l’extension Chrome, saisissez un mot-clé dans **Groupes Facebook** 
 
 ![Schéma du tableau avec les notes, les paliers et les états de trois jours](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-groupes.svg)
 
+### Comment changer de profil Facebook ?
+
+Cliquez sur le bouton **Facebook** en haut de l’espace membre, puis sur le nom du profil ou de la Page. Laissez la fenêtre temporaire ouverte et attendez que le repère **Actif** confirme le changement. Il est bloqué pendant un scan ou si deux profils portent le même nom. La fonction a été testée par simulation, sans changement de profil réel.
+
+![Schéma de la fenêtre Liaison Facebook avec un profil actif, deux Pages fictives et les quatre étapes du changement](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-liaison.svg)
+
 ### Que signifie la note d’un groupe ?
 
 C’est une note globale sur 100 qui combine le potentiel du groupe et vos résultats. Passez la souris sur la note pour voir le détail.
