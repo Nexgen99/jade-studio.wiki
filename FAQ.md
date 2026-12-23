@@ -26,6 +26,52 @@ Le code QR d’un lien court permet de compter les redirections dans « Suivi de
 
 Non. Les données d’un compte ne sont pas partagées entre membres.
 
+## Guides illustrés
+
+Les captures montrent des données fictives pour un atelier photo.
+
+### Où sont mon profil et mes paramètres ?
+
+Cliquez sur votre prénom ou votre initiale en haut à droite. Dans **Paramètres**, choisissez la page à ouvrir après la connexion et enregistrez votre choix. **Déconnexion** ferme votre session. Les administrateurs disposent aussi du lien **Administration**.
+
+![Menu de Léa ouvert avec Profil, Paramètres et Déconnexion](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-compte.png)
+
+### Comment réutiliser un produit ?
+
+Enregistrez votre produit, puis ouvrez **Créateur de publicités** ou **Plans de rémunération** au bas de sa fiche pour reprendre ses renseignements.
+
+![Fiche du webinaire Atelier photo à 100 $ et ses deux raccourcis](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-produit.png)
+
+### Où créer un lien court ?
+
+Dans **Liens UTM et QR**, cliquez sur **Ajouter** et enregistrez la campagne. Sous le lien complet, cliquez sur **Créer un lien court**. Dans cet exemple, le paramètre affilié `ref=Lea` reste dans l’adresse.
+
+![Campagne atelier avec le bouton Créer un lien court sous son adresse UTM](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-campagne.png)
+
+### Quel nom donner à ma publication ?
+
+Choisissez un nom qui identifie le lieu de diffusion. Utilisez un lien distinct pour chaque groupe. Le produit et l’affilié servent au classement. Vérifiez que le lien de destination contient déjà le code demandé par le vendeur. Le code personnalisé et la date d’expiration sont facultatifs.
+
+![Formulaire de lien court pour un groupe Facebook avec le produit Atelier photo et le code atelier-photo](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-court.png)
+
+### Quelle source génère le plus de clics ?
+
+Dans **Suivi des publications**, choisissez une période, puis **Source** sous « Regrouper par ». Cliquez sur une barre pour voir les liens correspondants. Dans cet exemple, Facebook représente 68 des 135 clics. Ces chiffres ne mesurent ni les visiteurs uniques ni les ventes.
+
+![Graphique des clics par source. Facebook 68, infolettre 42 et Instagram 25](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-clics.png)
+
+### Une publication planifiée est-elle envoyée automatiquement ?
+
+Le statut **Planifiée** vous rappelle la date prévue. Cliquez sur l’icône de copie à droite du titre, puis collez le texte dans le réseau social et publiez-le vous-même.
+
+![Publication Atelier photo planifiée avec les commandes pour copier, modifier et supprimer](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publication.png)
+
+### Comment lire le résultat d’un plan ?
+
+Pour une vente de 100 $ et une commission de 20 % sur un niveau, la simulation réserve 20 $ à l’affilié. Il reste 80 $ au vendeur avant frais et taxes. Aucun versement ne sera effectué.
+
+![Simulation Atelier photo avec une commission de 20 % et un solde vendeur de 80 $](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-plan.png)
+
 ## Dépannage
 
 ### Je ne reçois pas le courriel
