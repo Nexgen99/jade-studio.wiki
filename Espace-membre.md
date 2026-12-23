@@ -5,7 +5,7 @@ L’espace membre est accessible après connexion. Son contenu est lié à votre
 Ouvrez le menu en haut à droite en sélectionnant votre prénom ou la pastille avec votre initiale. Sur un petit écran, seule l’initiale peut apparaître.
 
 - **Profil** affiche votre prénom et le nombre total de tâches, de publications et de produits enregistrés. Le total des tâches inclut les tâches terminées, alors que le tableau de bord compte les tâches ouvertes.
-- **Paramètres** permet de choisir la page à ouvrir après la connexion. Sélectionnez par exemple « Horaire », puis cliquez sur « Enregistrer ». Ce choix s’applique à ce navigateur, y compris si une autre personne l’utilise. Un lien direct vers un outil ouvre toujours cet outil.
+- **Paramètres** permet de choisir la page à ouvrir après la connexion. Sélectionnez par exemple « Horaire », puis cliquez sur « Enregistrer ». Ce choix s’applique à ce navigateur, y compris si une autre personne l’utilise. Un lien direct vers un outil ouvre toujours cet outil. Les paramètres contiennent aussi l’objectif quotidien, les rappels et les automatisations de [[Mes tâches|Mes-taches]], qui suivent votre compte.
 - **Déconnexion** termine la session et vous ramène à l’accueil. La même commande reste accessible au bas du menu latéral.
 
 La langue suit celle du navigateur. Jade Studio utilise le français ou l’espagnol lorsque cette langue est détectée et l’anglais dans les autres cas.
@@ -18,7 +18,7 @@ Le menu du compte affiche **Administration** uniquement pour les administrateurs
 
 - **Trouver un outil** : appuyez sur <kbd>Ctrl</kbd> + <kbd>K</kbd>, ou <kbd>⌘</kbd> + <kbd>K</kbd> sur Mac, et tapez son nom.
 - **Réorganiser le menu** : cliquez sur « Personnaliser le menu », glissez les cartes ou utilisez <kbd>↑</kbd> et <kbd>↓</kbd>, puis enregistrez. « Rétablir l’ordre initial » ramène la disposition de départ. Cliquez sur le titre d’une section pour la réduire. Ces choix restent dans le navigateur utilisé.
-- **Retrouver un élément** : utilisez le champ « Rechercher… » de l’outil. Mes tâches n’en a pas.
+- **Retrouver un élément** : utilisez le champ « Rechercher… » de l’outil.
 - **Enregistrer** : cliquez sur « Enregistrer » et attendez le message « Enregistré ». Cocher une tâche enregistre directement.
 - **Supprimer** : une confirmation est demandée. L’interface ne permet pas de restaurer un élément supprimé.
 
@@ -37,17 +37,16 @@ Il présente l’agenda, jusqu’à quatre tâches, les raccourcis vers les outi
 
 ## Mes tâches
 
-Écrivez une tâche dans « Ajouter une tâche… », puis validez. Cliquez dessus pour la marquer comme faite ou la rouvrir. Les tâches terminées passent en bas de la liste.
-
-Il n’y a pas de champ d’échéance. Inscrivez la date dans le texte ou créez une activité dans l’Horaire.
+Organisez votre travail en liste, en Kanban ou dans un calendrier. Cliquez sur « Nouvelle tâche », donnez-lui un titre, puis ajoutez au besoin une échéance, une priorité, une récurrence, un rappel ou des sous-tâches. Le guide [[Mes tâches|Mes-taches]] explique les vues, le suivi du temps et les automatisations.
 
 ## Horaire
 
 Choisissez un jour, cliquez sur « Ajouter », puis indiquez la date, l’heure, l’activité et des notes au besoin.
 
-- L’agenda affiche aussi les publications datées, sauf celles à l’état « Ignorée ».
+- L’agenda affiche aussi les publications datées, sauf celles à l’état « Ignorée », et les tâches non terminées qui ont une échéance.
 - L’heure inscrite n’est pas convertie si vous changez de fuseau horaire.
-- Aucun rappel n’est envoyé et aucun calendrier externe n’est synchronisé.
+- Une activité n’a pas de rappel. Une [[tâche|Mes-taches]] peut en afficher un dans Jade Studio.
+- Aucun courriel de rappel n’est envoyé et aucun calendrier externe n’est synchronisé.
 
 ## Autres outils
 

@@ -26,6 +26,7 @@ Vous préparez un webinaire ou une formation ? Commencez par une annonce, créez
 | Utiliser les trois outils sans inscription | [Outils publics](Outils-publics) |
 | Confirmer votre adresse ou réinitialiser votre mot de passe | [Compte et courriels](Compte-et-courriels) |
 | Voir votre profil, choisir la page de démarrage ou gérer votre horaire | [Espace membre](Espace-membre) |
+| Organiser vos tâches, vos rappels et vos objectifs | [Mes tâches](Mes-taches) |
 | Rechercher et noter des groupes Facebook | [Groupes Facebook](Groupes-Facebook) |
 | Vérifier ce qui fonctionne déjà et ce qui reste prévu | [Statut du projet](Statut-du-projet) |
 

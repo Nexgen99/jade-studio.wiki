@@ -22,7 +22,7 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | --- | --- |
 | Outils publics | Liens UTM, annonce et simulation de commissions, sans compte |
 | Compte | Inscription, confirmation par courriel, connexion et réinitialisation du mot de passe |
-| Espace personnel | Tableau de bord, tâches, horaire, menu personnalisable et répertoire réservé aux administrateurs |
+| Espace personnel | Tableau de bord, [tâches avec rappels et automatisations facultatives](Mes-taches), horaire, menu personnalisable et répertoire réservé aux administrateurs |
 | Marketing | Annonces, planification, tags, liens UTM, codes QR et suivi des clics par lien court |
 | Communication | Messages, invitations, commentaires et carnet d’entraide, pour un usage privé |
 | Vente et affiliation | Fiches produits, ventes et affiliés saisis à la main, simulations de commissions |
@@ -55,7 +55,7 @@ Cette liste reprend les mentions du site. Elle ne constitue ni un calendrier ni 
 - Mesure des visiteurs uniques et identification automatique des lectures de codes QR
 - Importation de ventes ou de contacts
 - Adhésion automatique à des groupes Facebook
-- Rappels et synchronisation avec un calendrier externe
+- Rappels par courriel ou par notification et synchronisation avec un calendrier externe
 - Exportation globale des données et suppression du compte depuis l’interface
 
 L’absence d’une fonction dans la liste « Prévu » signifie simplement qu’aucune annonce n’a été faite à son sujet.

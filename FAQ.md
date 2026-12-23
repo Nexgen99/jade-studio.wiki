@@ -36,6 +36,12 @@ Cliquez sur votre prénom ou votre initiale en haut à droite. Dans **Paramètre
 
 ![Menu de Léa ouvert avec Profil, Paramètres et Déconnexion](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-compte.png)
 
+### Comment organiser mes tâches ?
+
+Dans **Mes tâches**, choisissez la vue Liste, Kanban ou Calendrier. Glissez une carte Kanban pour changer son statut. Une tâche récurrente revient quand vous la terminez. Les rappels s’affichent seulement dans Jade Studio, et les automatisations sont désactivées par défaut. Consultez le guide [[Mes tâches|Mes-taches]].
+
+![Schéma de la vue Kanban avec les compteurs, l’objectif quotidien et quatre colonnes de tâches fictives](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-taches.svg)
+
 ### Comment réutiliser un produit ?
 
 Enregistrez votre produit, puis ouvrez **Créateur de publicités** ou **Plans de rémunération** au bas de sa fiche pour reprendre ses renseignements.
