@@ -5,11 +5,11 @@ Vous préparez un webinaire ou une formation ? Commencez par une annonce, créez
 [Rédiger une annonce](https://dev.jade-studio.ca/#offre) · [Créer un lien UTM](https://dev.jade-studio.ca/#campagne) · [Simuler les commissions](https://dev.jade-studio.ca/#affiliation)
 
 > [!NOTE]
-> Le projet est en développement. Ce wiki décrit la version 0.0.4 offerte sur [dev.jade-studio.ca](https://dev.jade-studio.ca). Le site [jade-studio.ca](https://jade-studio.ca) affiche « Bientôt en ligne ».
+> Le projet est en développement. Ce wiki décrit le site 0.0.4 et l’extension 0.0.9 offerts sur [dev.jade-studio.ca](https://dev.jade-studio.ca). Le site [jade-studio.ca](https://jade-studio.ca) affiche « Bientôt en ligne ».
 
 ![Tableau de bord avec agenda, tâches et raccourcis](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/tableau-de-bord.png)
 
-*Tableau de bord de l’espace membre, avec des données fictives.*
+*Tableau de bord de l’espace membre, avec des données fictives. Depuis cette capture, « Publication hebdomadaire » est devenu « Gestionnaire de publications multiréseaux ».*
 
 ## Préparer le lancement d’un webinaire
 
@@ -26,6 +26,7 @@ Vous préparez un webinaire ou une formation ? Commencez par une annonce, créez
 | Utiliser les trois outils sans inscription | [Outils publics](Outils-publics) |
 | Confirmer votre adresse ou réinitialiser votre mot de passe | [Compte et courriels](Compte-et-courriels) |
 | Voir votre profil, choisir la page de démarrage ou gérer votre horaire | [Espace membre](Espace-membre) |
+| Rechercher et noter des groupes Facebook | [Groupes Facebook](Groupes-Facebook) |
 | Vérifier ce qui fonctionne déjà et ce qui reste prévu | [Statut du projet](Statut-du-projet) |
 
 ## Besoin d’aide ?

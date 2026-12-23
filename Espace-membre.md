@@ -17,6 +17,7 @@ Le menu du compte affiche **Administration** uniquement pour les administrateurs
 ## Gestes communs
 
 - **Trouver un outil** : appuyez sur <kbd>Ctrl</kbd> + <kbd>K</kbd>, ou <kbd>⌘</kbd> + <kbd>K</kbd> sur Mac, et tapez son nom.
+- **Réorganiser le menu** : cliquez sur « Personnaliser le menu », glissez les cartes ou utilisez <kbd>↑</kbd> et <kbd>↓</kbd>, puis enregistrez. « Rétablir l’ordre initial » ramène la disposition de départ. Cliquez sur le titre d’une section pour la réduire. Ces choix restent dans le navigateur utilisé.
 - **Retrouver un élément** : utilisez le champ « Rechercher… » de l’outil. Mes tâches n’en a pas.
 - **Enregistrer** : cliquez sur « Enregistrer » et attendez le message « Enregistré ». Cocher une tâche enregistre directement.
 - **Supprimer** : une confirmation est demandée. L’interface ne permet pas de restaurer un élément supprimé.

@@ -11,6 +11,7 @@
 - [[Compte et courriels|Compte-et-courriels]]
 - [[Espace membre|Espace-membre]]
 - [[Marketing]]
+- [[Groupes Facebook|Groupes-Facebook]]
 - [[Communication et entraide|Communication-et-entraide]]
 - [[Vente et affiliation|Vente-et-affiliation]]
 

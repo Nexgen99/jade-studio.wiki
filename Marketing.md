@@ -1,4 +1,4 @@
-Ces outils de l’[[espace membre|Espace-membre]] préparent vos contenus. Ils ne publient rien et ne se connectent à aucun réseau social.
+Ces outils de l’[[espace membre|Espace-membre]] préparent vos contenus. Ils ne publient rien à votre place. Seule la recherche de groupes lit des résultats Facebook, avec l’extension Chrome.
 
 ## Créateur de publicités
 
@@ -12,12 +12,14 @@ https://example.com/formation
 
 - Le canal (Facebook, Instagram, LinkedIn ou Courriel) sert uniquement au classement.
 - « Dupliquer » ouvre une copie à modifier.
-- « Publication hebdomadaire » reprend l’annonce dans une publication à planifier.
+- « Gestionnaire de publications multiréseaux » reprend l’annonce dans une publication à planifier.
 - « Importer le brouillon local » apparaît si une annonce de l’accueil est enregistrée dans ce navigateur.
 
 L’outil prépare du texte. Il ne crée ni image ni campagne payante.
 
-## Publication hebdomadaire
+## Gestionnaire de publications multiréseaux
+
+Cet outil s’appelait auparavant « Publication hebdomadaire ». La connexion aux réseaux et la diffusion automatique ne sont pas encore offertes.
 
 Ajoutez un titre, un texte, une date et un état : « Brouillon », « Planifiée », « Publiée » ou « Ignorée ».
 
@@ -27,9 +29,7 @@ Le jour venu, copiez le texte, retirez la date placée au début, publiez-le vou
 
 ## Groupes Facebook
 
-Conservez le nom, le sujet, le lien et des notes pour chaque groupe. Le lien doit commencer par `https://www.facebook.com/groups/`.
-
-Pour en chercher d’autres, tapez un sujet dans le champ de recherche et cliquez sur « Facebook ↗ ». La recherche s’ouvre sur Facebook. Vos groupes ne sont pas importés.
+Recherchez des groupes par mot-clé avec l’extension Chrome, classez-les par note et suivez l’état de vos publications sur la semaine. Consultez le guide illustré [[Groupes Facebook|Groupes-Facebook]].
 
 ## Tags
 

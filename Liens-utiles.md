@@ -9,6 +9,11 @@
 - [Préparer une annonce](https://dev.jade-studio.ca/#offre)
 - [Simuler les commissions](https://dev.jade-studio.ca/#affiliation)
 
+## Extension Chrome
+
+- [Télécharger l’extension Jade Studio 0.0.9](https://dev.jade-studio.ca/Jade-Studio-0.0.9.zip)
+- [[Installer l’extension|Groupes-Facebook]]
+
 ## Dépôt GitHub
 
 - [Code public, branche dev](https://github.com/Nexgen99/jade-studio/tree/dev)

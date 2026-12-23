@@ -66,6 +66,20 @@ Le statut **Planifiée** vous rappelle la date prévue. Cliquez sur l’icône d
 
 ![Publication Atelier photo planifiée avec les commandes pour copier, modifier et supprimer](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publication.png)
 
+*La capture montre l’ancien nom de l’outil, devenu « Gestionnaire de publications multiréseaux ».*
+
+### Comment trouver des groupes Facebook ?
+
+Installez l’extension Chrome, saisissez un mot-clé dans **Groupes Facebook** et gardez la fenêtre de scan au premier plan. Le guide [[Groupes Facebook|Groupes-Facebook]] détaille chaque étape. Le scan a été vérifié par simulation et un essai réel complet reste à faire.
+
+![Schéma du tableau avec les notes, les paliers et les états de trois jours](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-groupes.svg)
+
+### Que signifie la note d’un groupe ?
+
+C’est une note globale sur 100 qui combine le potentiel du groupe et vos résultats. Passez la souris sur la note pour voir le détail.
+
+![Schéma de l’infobulle d’une note de 56 sur 100 et de la répartition entre potentiel et résultats](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-note-groupe.svg)
+
 ### Comment lire le résultat d’un plan ?
 
 Pour une vente de 100 $ et une commission de 20 % sur un niveau, la simulation réserve 20 $ à l’affilié. Il reste 80 $ au vendeur avant frais et taxes. Aucun versement ne sera effectué.
@@ -97,6 +111,10 @@ La page se recharge sans enregistrer le changement en cours. Refaites-le en gard
 ### Mon lien est refusé
 
 Utilisez une adresse complète commençant par `https://` ou `http://`. Un groupe Facebook exige une adresse `https://www.facebook.com/groups/…`.
+
+### L’extension n’est pas détectée ou le scan est incomplet
+
+Vérifiez que l’extension est activée dans `chrome://extensions`, rechargez l’espace membre et gardez Facebook connecté. Consultez [[Groupes Facebook|Groupes-Facebook]].
 
 ### Un élément semble avoir disparu
 
