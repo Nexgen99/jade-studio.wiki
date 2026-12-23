@@ -1,8 +1,8 @@
-Welcome to the jade-studio wiki!
+# Découvrez Jade Studio
 
-# Documentation de Jade Studio
+Vous préparez un webinaire ou une formation ? Commencez par une annonce, créez un lien différent pour chaque canal et estimez les commissions de vos affiliés. Ces trois outils sont accessibles sans compte.
 
-Jade Studio réunit des outils en ligne pour préparer la promotion de produits numériques, organiser ses activités et simuler des commissions d’affiliation.
+[Rédiger une annonce](https://dev.jade-studio.ca/#offre) · [Créer un lien UTM](https://dev.jade-studio.ca/#campagne) · [Simuler les commissions](https://dev.jade-studio.ca/#affiliation)
 
 > [!NOTE]
 > Le projet est en développement. Ce wiki décrit la version 0.0.4 offerte sur [dev.jade-studio.ca](https://dev.jade-studio.ca). Le site [jade-studio.ca](https://jade-studio.ca) affiche « Bientôt en ligne ».
@@ -11,21 +11,23 @@ Jade Studio réunit des outils en ligne pour préparer la promotion de produits 
 
 *Tableau de bord de l’espace membre, avec des données fictives.*
 
-## Commencer
+## Préparer le lancement d’un webinaire
 
-- [[Premiers pas|Premiers-pas]] : essayer un outil, créer un compte et suivre un exemple complet
-- [[Statut du projet|Statut-du-projet]] : ce qui fonctionne, ce qui est une maquette et ce qui est prévu
+1. **Créez la fiche du webinaire.** Dans « Mes produits », indiquez le titre, le prix et le lien d’inscription. Réutilisez cette fiche pour rédiger votre annonce. [[Guide des produits|Vente-et-affiliation]]
+2. **Distinguez vos canaux.** Créez un lien UTM pour votre infolettre et un autre pour Facebook. Téléchargez un code QR pour votre affiche. Les liens identifient la campagne, mais ne confirment pas une vente. [[Guide marketing|Marketing]]
+3. **Planifiez les publications.** Choisissez les groupes et les tags, préparez une invitation et inscrivez une relance dans votre horaire. Copiez les textes dans le réseau social de votre choix. [[Communication et entraide|Communication-et-entraide]]
+4. **Estimez les commissions.** Ajoutez vos affiliés au réseau, saisissez les ventes par code et comparez les répartitions sur un à cinq niveaux. Les commissions restent des simulations. [[Vente et affiliation|Vente-et-affiliation]]
 
-## Guides
+## Trouver le bon outil
 
-- [[Outils publics|Outils-publics]] : liens UTM, annonce et commissions, sans compte
-- [[Compte et courriels|Compte-et-courriels]] : inscription, connexion et mot de passe
-- [[Espace membre|Espace-membre]] : tableau de bord, tâches et horaire
-- [[Marketing]] : publicités, publications, groupes, tags et codes QR
-- [[Communication et entraide|Communication-et-entraide]] : messages, invitations, commentaires et demandes d’aide
-- [[Vente et affiliation|Vente-et-affiliation]] : produits, ventes, réseau et plans de rémunération
+| Vous souhaitez… | Guide |
+| --- | --- |
+| Faire un premier essai de bout en bout | [Premiers pas](Premiers-pas) |
+| Utiliser les trois outils sans inscription | [Outils publics](Outils-publics) |
+| Confirmer votre adresse ou réinitialiser votre mot de passe | [Compte et courriels](Compte-et-courriels) |
+| Voir votre profil, choisir la page de démarrage ou gérer votre horaire | [Espace membre](Espace-membre) |
+| Vérifier ce qui fonctionne déjà et ce qui reste prévu | [Statut du projet](Statut-du-projet) |
 
-## Aide
+## Besoin d’aide ?
 
-- [[FAQ]] : réponses courtes et dépannage
-- [[Liens utiles|Liens-utiles]] : sites, dépôt et signalements
+Consultez la [[FAQ]] ou les [[liens utiles|Liens-utiles]] pour signaler un problème.

@@ -41,4 +41,10 @@ Cet outil enregistre les liens de campagne dans votre compte. Le principe des li
 
 Pour obtenir un code QR, enregistrez le lien, cliquez sur « QR », puis sur « Télécharger ». Testez l’image avec un téléphone avant de l’imprimer. Si vous modifiez le lien, téléchargez un nouveau code : l’ancien mène toujours à l’adresse précédente.
 
-Les visites se consultent dans l’outil d’analyse de la page de destination.
+### Liens courts et statistiques
+
+Dans **Liens UTM et QR**, enregistrez une campagne puis sélectionnez **Créer un lien court**. Donnez un nom à la publication et, si nécessaire, choisissez un produit, un affilié, un code personnalisé et une date d’expiration. Conservez le code affilié du vendeur dans l’adresse de destination. Le choix d’un affilié sert au classement interne.
+
+Partagez le lien ou le QR de la section **Suivi des publications**. Créez un lien par diffusion pour comparer les clics par source, campagne, publication, produit ou affilié. Cliquez sur une barre pour afficher le détail. Un repartage reste attribué au lien d’origine. Les clics peuvent inclure des robots et ne confirment ni une visite unique ni une vente.
+
+Un lien court conserve la destination choisie à sa création. Pour arrêter les redirections, désactivez-le dans la liste des liens courts.

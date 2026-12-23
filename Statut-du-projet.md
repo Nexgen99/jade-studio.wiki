@@ -13,8 +13,8 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | --- | --- |
 | Outils publics | Liens UTM, annonce et simulation de commissions, sans compte |
 | Compte | Inscription, confirmation par courriel, connexion et réinitialisation du mot de passe |
-| Espace personnel | Tableau de bord, tâches et horaire |
-| Marketing | Annonces, planification, répertoire de groupes, tags, liens UTM et codes QR |
+| Espace personnel | Tableau de bord, tâches, horaire et répertoire réservé aux administrateurs |
+| Marketing | Annonces, planification, répertoire de groupes, tags, liens UTM, codes QR et suivi des clics par lien court |
 | Communication | Messages, invitations, commentaires et carnet d’entraide, pour un usage privé |
 | Vente et affiliation | Fiches produits, ventes et affiliés saisis à la main, simulations de commissions |
 | Langues | Français, anglais et espagnol |
@@ -39,7 +39,7 @@ Cette liste reprend les mentions du site. Elle ne constitue ni un calendrier ni 
 
 - Publication sur les réseaux sociaux et envoi de messages ou d’invitations
 - Versement de commissions
-- Mesure des clics, des visites ou des lectures de codes QR
+- Mesure des visiteurs uniques et identification automatique des lectures de codes QR
 - Importation de ventes, de contacts ou de groupes
 - Rappels et synchronisation avec un calendrier externe
 - Exportation globale des données et suppression du compte depuis l’interface

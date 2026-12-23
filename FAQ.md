@@ -20,7 +20,7 @@ Non. Les ventes sont saisies à la main et les commissions sont des simulations.
 
 ### Un lien UTM ou un code QR compte-t-il les visites ?
 
-Pas dans Jade Studio. Consultez l’outil d’analyse de la page de destination.
+Le code QR d’un lien court permet de compter les redirections dans « Suivi des publications ». Les ouvertures du même lien par un autre moyen sont comptées aussi. Pour isoler un support imprimé, réservez-lui un lien court distinct. Le code QR d’une campagne directe ne déclenche aucun suivi dans Jade Studio.
 
 ### Les autres membres voient-ils mes données ?
 

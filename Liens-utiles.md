@@ -14,7 +14,6 @@
 - [Code public, branche dev](https://github.com/Nexgen99/jade-studio/tree/dev)
 - [README](https://github.com/Nexgen99/jade-studio/blob/dev/README.md)
 - [FAQ complète](https://github.com/Nexgen99/jade-studio/blob/dev/FAQ.md)
-- [Guide des tests](https://github.com/Nexgen99/jade-studio/blob/dev/e2e/README.md)
 - [Signalements](https://github.com/Nexgen99/jade-studio/issues)
 
-Le dépôt permet de lire l’interface et de lancer les tests. Il ne contient pas tout le nécessaire pour installer un service autonome avec comptes et courriels. Il n’a pas de licence générale ; les composants tiers conservent leurs propres conditions.
+Le dépôt permet de lire l’interface. Il ne contient pas tout le nécessaire pour installer un service autonome avec comptes et courriels. Il n’a pas de licence générale ; les composants tiers conservent leurs propres conditions.

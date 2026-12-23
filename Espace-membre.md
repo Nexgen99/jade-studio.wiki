@@ -1,5 +1,19 @@
 L’espace membre est accessible après connexion. Son contenu est lié à votre compte et n’est pas partagé avec les autres membres.
 
+## Profil et paramètres
+
+Ouvrez le menu en haut à droite en sélectionnant votre prénom ou la pastille avec votre initiale. Sur un petit écran, seule l’initiale peut apparaître.
+
+- **Profil** affiche votre prénom et le nombre total de tâches, de publications et de produits enregistrés. Le total des tâches inclut les tâches terminées, alors que le tableau de bord compte les tâches ouvertes.
+- **Paramètres** permet de choisir la page à ouvrir après la connexion. Sélectionnez par exemple « Horaire », puis cliquez sur « Enregistrer ». Ce choix s’applique à ce navigateur, y compris si une autre personne l’utilise. Un lien direct vers un outil ouvre toujours cet outil.
+- **Déconnexion** termine la session et vous ramène à l’accueil. La même commande reste accessible au bas du menu latéral.
+
+La langue suit celle du navigateur. Jade Studio utilise le français ou l’espagnol lorsque cette langue est détectée et l’anglais dans les autres cas.
+
+## Administration
+
+Le menu du compte affiche **Administration** uniquement pour les administrateurs. Le répertoire en lecture seule permet de rechercher un compte par prénom ou courriel, de filtrer les rôles et les états, puis de consulter les dates d’inscription et de dernière connexion.
+
 ## Gestes communs
 
 - **Trouver un outil** : appuyez sur <kbd>Ctrl</kbd> + <kbd>K</kbd>, ou <kbd>⌘</kbd> + <kbd>K</kbd> sur Mac, et tapez son nom.
