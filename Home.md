@@ -5,7 +5,7 @@ Vous préparez un webinaire ou une formation ? Commencez par une annonce, créez
 [Rédiger une annonce](https://dev.jade-studio.ca/#offre) · [Créer un lien UTM](https://dev.jade-studio.ca/#campagne) · [Simuler les commissions](https://dev.jade-studio.ca/#affiliation)
 
 > [!NOTE]
-> Le projet est en développement. Ce wiki décrit le site 0.0.4 et l’extension 0.0.14 offerts sur [dev.jade-studio.ca](https://dev.jade-studio.ca). Le site [jade-studio.ca](https://jade-studio.ca) affiche « Bientôt en ligne ».
+> Le projet est en développement. Ce wiki décrit le site 0.0.4 et l’extension 0.0.15 offerts sur [dev.jade-studio.ca](https://dev.jade-studio.ca). Le site [jade-studio.ca](https://jade-studio.ca) affiche « Bientôt en ligne ».
 
 ![Tableau de bord avec agenda, tâches et raccourcis](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/tableau-de-bord.png)
 

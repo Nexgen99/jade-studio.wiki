@@ -2,30 +2,36 @@ Ces outils de l’[[espace membre|Espace-membre]] préparent vos contenus. Ils n
 
 ## Créateur de publicités
 
-Préparez une semaine type, du lundi au dimanche, avec une publicité par jour au maximum. Le compteur indique le nombre de jours occupés sur sept.
+Préparez une semaine type en sept colonnes, du lundi au dimanche, avec une publicité par jour au maximum. Le compteur indique le nombre de jours occupés sur sept.
 
-![Schéma de la semaine publicitaire avec trois jours occupés, quatre jours libres et une publicité à répartir](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
+![Schéma de la grille du lundi au dimanche avec trois publicités fictives, leur image, leur texte et leur profil](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
 
-1. Sur un jour libre, cliquez sur **Créer une publicité**.
-2. Indiquez le titre, le format, le prix et le canal. Le lien et le texte sont facultatifs.
-3. Vérifiez le **Jour de la semaine**, puis enregistrez.
+1. Dans la colonne du jour, cliquez sur **Importer** et choisissez une image JPG, PNG ou WebP de 12 Mo au maximum.
+2. Écrivez votre texte sous l’aperçu carré.
+3. Choisissez un profil dans **Poster en tant que**.
+4. Cliquez sur **Enregistrer**, au-dessus de la grille. Tous les jours modifiés sont enregistrés ensemble.
 
-```text
-Apprenez à préparer votre premier lancement.
-Formation · Vendre en ligne · 49,99 $
-https://example.com/formation
-```
+L’image, le texte et le profil sont facultatifs. Jade Studio conserve une copie réduite de l’image dans votre compte : gardez votre fichier d’origine.
 
-- Le canal (Facebook, Instagram, LinkedIn ou Courriel) sert uniquement au classement.
-- Les publicités créées avant la semaine type figurent sous **À répartir**. Modifiez-les pour leur donner un jour libre.
-- « Libérer le jour » conserve la publicité et la replace sous « À répartir ».
-- « Dupliquer » ouvre une copie à modifier, s’il reste un jour libre.
-- « Gestionnaire de publications multiréseaux » reprend l’annonce dans une publication et propose le prochain jour correspondant. Vous pouvez changer la date avant d’enregistrer.
-- « Importer le brouillon local » apparaît si une annonce de l’accueil est enregistrée dans ce navigateur et qu’un jour est libre.
+### Choisir un profil
 
-Quand les sept jours sont occupés, libérez un jour avant d’ajouter une publicité.
+La liste demande l’[[extension 0.0.15|Groupes-Facebook]] et Facebook ouvert dans le même navigateur. Cliquez sur **Actualiser les profils**, attendez la fin de la lecture, puis choisissez un profil ou une Page pour chaque jour. Deux profils du même nom ne peuvent pas être choisis.
 
-L’outil prépare du texte. Il ne crée ni image ni campagne payante et ne publie rien automatiquement.
+> [!IMPORTANT]
+> « Poster en tant que » est un aide-mémoire. Ce choix ne change pas le compte actif sur Facebook et ne publie rien.
+
+### Options d’un jour enregistré
+
+Ouvrez **Options** sous le jour pour copier, modifier ou supprimer la publicité, ou pour utiliser ces commandes.
+
+- **Modifier** permet d’ajouter un titre, un prix, un lien et un canal, ou de changer de jour. Le canal sert uniquement au classement.
+- **Libérer le jour** conserve la publicité et la place sous **À répartir**, au bas de la grille. Les anciennes publicités sans jour s’y trouvent aussi.
+- **Dupliquer** ouvre une copie du texte, s’il reste un jour libre. L’image et le profil ne sont pas repris.
+- **Gestionnaire de publications multiréseaux** reprend le texte dans une publication et propose le prochain jour correspondant, que vous pouvez changer.
+
+« Importer le brouillon local » apparaît si une annonce de l’accueil est enregistrée dans ce navigateur et qu’un jour est libre.
+
+L’outil ne crée ni image ni campagne payante et ne publie rien automatiquement.
 
 ## Gestionnaire de publications multiréseaux
 

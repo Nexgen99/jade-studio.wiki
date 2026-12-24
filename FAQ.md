@@ -50,9 +50,9 @@ Enregistrez votre produit, puis ouvrez **Créateur de publicités** ou **Plans d
 
 ### Comment préparer mes publicités de la semaine ?
 
-Dans **Créateur de publicités**, cliquez sur **Créer une publicité** à côté d’un jour libre. Chaque jour accepte une seule publicité. Vos anciennes publicités vous attendent sous **À répartir**. « Libérer le jour » les y replace sans les effacer. La publication reste manuelle. Consultez le guide [[Marketing]].
+Dans **Créateur de publicités**, chaque colonne correspond à un jour. Cliquez sur **Importer** pour ajouter une image, écrivez le texte, choisissez un profil, puis cliquez sur **Enregistrer**. Pour remplir la liste des profils, cliquez d’abord sur **Actualiser les profils**. Ce choix ne change pas de compte sur Facebook et la publication reste manuelle. Consultez le guide [[Marketing]].
 
-![Schéma de la semaine publicitaire avec trois jours occupés, quatre jours libres et une publicité à répartir](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
+![Schéma de la grille du lundi au dimanche avec trois publicités fictives, leur image, leur texte et leur profil](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
 
 ### Où créer un lien court ?
 
@@ -137,6 +137,10 @@ Vérifiez que l’extension est activée dans `chrome://extensions`, rechargez l
 ### Un élément semble avoir disparu
 
 Videz le champ de recherche. Pour une vente, choisissez une période plus longue. Vérifiez aussi que vous utilisez le bon compte.
+
+### « Import impossible » ou « Aucun profil reçu »
+
+Pour une image, utilisez un fichier JPG, PNG ou WebP de 12 Mo au maximum. Pour les profils, vérifiez que l’extension 0.0.15 est installée et que le bouton **Facebook** indique « Facebook détecté », puis cliquez de nouveau sur **Actualiser les profils**.
 
 ### « Importer le brouillon local » n’apparaît pas
 

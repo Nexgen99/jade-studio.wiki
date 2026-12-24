@@ -2,9 +2,9 @@ Cet outil de l’[[espace membre|Espace-membre]] recherche des groupes par mot-c
 
 | Composant | Version |
 | --- | --- |
-| Extension Jade Studio | [0.0.14](https://dev.jade-studio.ca/Jade-Studio-0.0.14.zip) |
+| Extension Jade Studio | [0.0.15](https://dev.jade-studio.ca/Jade-Studio-0.0.15.zip) |
 | Module Groupes Facebook | 0.0.10 |
-| Module Liaison Facebook | 0.0.6 |
+| Module Liaison Facebook | 0.0.7 |
 
 > [!IMPORTANT]
 > Le scan a été vérifié avec des simulations. Un essai réel complet sur Facebook reste à faire. Vérifiez les groupes importés avant de les utiliser.
@@ -13,7 +13,7 @@ Cet outil de l’[[espace membre|Espace-membre]] recherche des groupes par mot-c
 
 Il faut Chrome 106 ou plus récent, sur ordinateur.
 
-1. Téléchargez [Jade-Studio-0.0.14.zip](https://dev.jade-studio.ca/Jade-Studio-0.0.14.zip) et décompressez-le dans un dossier que vous conserverez.
+1. Téléchargez [Jade-Studio-0.0.15.zip](https://dev.jade-studio.ca/Jade-Studio-0.0.15.zip) et décompressez-le dans un dossier que vous conserverez.
 2. Ouvrez `chrome://extensions` et activez le **Mode développeur**.
 3. Cliquez sur **Charger l’extension non empaquetée** et choisissez le dossier.
 4. Rechargez l’espace membre. L’indicateur en haut à droite doit afficher « Facebook détecté » lorsque vous êtes connecté à Facebook.

@@ -5,9 +5,9 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | Composant | Version |
 | --- | --- |
 | Site | 0.0.4 |
-| Extension Jade Studio pour Chrome | 0.0.14 |
+| Extension Jade Studio pour Chrome | 0.0.15 |
 | Module Groupes Facebook | 0.0.10 |
-| Module Liaison Facebook | 0.0.6 |
+| Module Liaison Facebook | 0.0.7 |
 
 ## Où en sont les sites
 
@@ -23,7 +23,7 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | Outils publics | Liens UTM, annonce et simulation de commissions, sans compte |
 | Compte | Inscription, confirmation par courriel, connexion et réinitialisation du mot de passe |
 | Espace personnel | Tableau de bord, [tâches avec rappels et automatisations facultatives](Mes-taches), horaire, menu personnalisable et répertoire réservé aux administrateurs |
-| Marketing | [Annonces réparties sur une semaine type](Marketing), planification, tags, liens UTM, codes QR et suivi des clics par lien court |
+| Marketing | [Publicités de la semaine avec image, texte et profil par jour](Marketing), planification, tags, liens UTM, codes QR et suivi des clics par lien court |
 | Communication | Messages, invitations, commentaires et carnet d’entraide, pour un usage privé |
 | Vente et affiliation | Fiches produits, ventes et affiliés saisis à la main, simulations de commissions |
 | Langues | Français, anglais et espagnol |
@@ -34,7 +34,9 @@ Une version de développement peut changer ou être temporairement indisponible.
 
 La recherche de [[Groupes Facebook|Groupes-Facebook]], la réserve, les paliers et la note globale sont offerts sur dev. Ils ont été vérifiés par simulation. Un scan complet sur Facebook reste à valider.
 
-Le [changement de profil Facebook](Groupes-Facebook) depuis Liaison est offert avec l’extension 0.0.14. Il a été testé par simulation. L’affichage des boutons a été vérifié en réel, mais un changement de profil réel reste à valider.
+Le [changement de profil Facebook](Groupes-Facebook) depuis Liaison est offert avec l’extension 0.0.15. Il a été testé par simulation. L’affichage des boutons a été vérifié en réel, mais un changement de profil réel reste à valider.
+
+La grille du [Créateur de publicités](Marketing) et ses menus ont été vérifiés dans Chrome. L’enregistrement a été testé avec des données fictives. Le choix « Poster en tant que » ne change pas de compte et ne publie rien.
 
 ## Maquettes et aperçus
 
