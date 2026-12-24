@@ -21,8 +21,8 @@ En cas de difficulté, consultez [[Compte et courriels|Compte-et-courriels]].
 
 1. Dans **Mes produits**, ajoutez la formation, son prix et son lien.
 2. Dans **Liens UTM et QR**, créez un lien avec la source `instagram` et le canal `social`.
-3. Sur la fiche de ce lien, cliquez sur **Créateur de publicités**. Le lien est repris dans une nouvelle annonce : complétez-la, puis enregistrez.
-4. Sur la fiche de l’annonce, cliquez sur **Gestionnaire de publications multiréseaux** et choisissez une date.
+3. Sur la fiche de ce lien, cliquez sur **Créateur de publicités**. Le lien est repris dans une nouvelle annonce : complétez-la, choisissez un jour libre, puis enregistrez.
+4. Sur la fiche de l’annonce, cliquez sur **Gestionnaire de publications multiréseaux** et vérifiez la date proposée.
 5. Le jour venu, copiez le texte et publiez-le vous-même, puis passez la fiche à l’état « Publiée ».
 6. Sur la fiche du produit, ouvrez **Plans de rémunération**. Avec les taux proposés de 20 %, 5 % et 2 %, il reste 73 $ au vendeur avant taxes et frais.
 7. Après une vente, inscrivez-la dans **Ventes** avec sa référence de commande.

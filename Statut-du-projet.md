@@ -23,7 +23,7 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | Outils publics | Liens UTM, annonce et simulation de commissions, sans compte |
 | Compte | Inscription, confirmation par courriel, connexion et réinitialisation du mot de passe |
 | Espace personnel | Tableau de bord, [tâches avec rappels et automatisations facultatives](Mes-taches), horaire, menu personnalisable et répertoire réservé aux administrateurs |
-| Marketing | Annonces, planification, tags, liens UTM, codes QR et suivi des clics par lien court |
+| Marketing | [Annonces réparties sur une semaine type](Marketing), planification, tags, liens UTM, codes QR et suivi des clics par lien court |
 | Communication | Messages, invitations, commentaires et carnet d’entraide, pour un usage privé |
 | Vente et affiliation | Fiches produits, ventes et affiliés saisis à la main, simulations de commissions |
 | Langues | Français, anglais et espagnol |

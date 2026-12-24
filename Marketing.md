@@ -2,7 +2,13 @@ Ces outils de l’[[espace membre|Espace-membre]] préparent vos contenus. Ils n
 
 ## Créateur de publicités
 
-Indiquez le titre, le format, le prix et le canal. Le lien et le texte sont facultatifs.
+Préparez une semaine type, du lundi au dimanche, avec une publicité par jour au maximum. Le compteur indique le nombre de jours occupés sur sept.
+
+![Schéma de la semaine publicitaire avec trois jours occupés, quatre jours libres et une publicité à répartir](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
+
+1. Sur un jour libre, cliquez sur **Créer une publicité**.
+2. Indiquez le titre, le format, le prix et le canal. Le lien et le texte sont facultatifs.
+3. Vérifiez le **Jour de la semaine**, puis enregistrez.
 
 ```text
 Apprenez à préparer votre premier lancement.
@@ -11,11 +17,15 @@ https://example.com/formation
 ```
 
 - Le canal (Facebook, Instagram, LinkedIn ou Courriel) sert uniquement au classement.
-- « Dupliquer » ouvre une copie à modifier.
-- « Gestionnaire de publications multiréseaux » reprend l’annonce dans une publication à planifier.
-- « Importer le brouillon local » apparaît si une annonce de l’accueil est enregistrée dans ce navigateur.
+- Les publicités créées avant la semaine type figurent sous **À répartir**. Modifiez-les pour leur donner un jour libre.
+- « Libérer le jour » conserve la publicité et la replace sous « À répartir ».
+- « Dupliquer » ouvre une copie à modifier, s’il reste un jour libre.
+- « Gestionnaire de publications multiréseaux » reprend l’annonce dans une publication et propose le prochain jour correspondant. Vous pouvez changer la date avant d’enregistrer.
+- « Importer le brouillon local » apparaît si une annonce de l’accueil est enregistrée dans ce navigateur et qu’un jour est libre.
 
-L’outil prépare du texte. Il ne crée ni image ni campagne payante.
+Quand les sept jours sont occupés, libérez un jour avant d’ajouter une publicité.
+
+L’outil prépare du texte. Il ne crée ni image ni campagne payante et ne publie rien automatiquement.
 
 ## Gestionnaire de publications multiréseaux
 

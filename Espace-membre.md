@@ -32,7 +32,7 @@ Il présente l’agenda, jusqu’à quatre tâches, les raccourcis vers les outi
 | --- | --- |
 | Tâches ouvertes | Tâches non cochées |
 | Publications prévues | Publications « Planifiée » à partir d’aujourd’hui |
-| Publicités enregistrées | Toutes vos annonces |
+| Publicités enregistrées | Toutes vos annonces, y compris celles à répartir |
 | Invitations en attente | Invitations à l’état « Envoyée » |
 
 ## Mes tâches

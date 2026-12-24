@@ -48,6 +48,12 @@ Enregistrez votre produit, puis ouvrez **Créateur de publicités** ou **Plans d
 
 ![Fiche du webinaire Atelier photo à 100 $ et ses deux raccourcis](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-produit.png)
 
+### Comment préparer mes publicités de la semaine ?
+
+Dans **Créateur de publicités**, cliquez sur **Créer une publicité** à côté d’un jour libre. Chaque jour accepte une seule publicité. Vos anciennes publicités vous attendent sous **À répartir**. « Libérer le jour » les y replace sans les effacer. La publication reste manuelle. Consultez le guide [[Marketing]].
+
+![Schéma de la semaine publicitaire avec trois jours occupés, quatre jours libres et une publicité à répartir](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-publicites.svg)
+
 ### Où créer un lien court ?
 
 Dans **Liens UTM et QR**, cliquez sur **Ajouter** et enregistrez la campagne. Sous le lien complet, cliquez sur **Créer un lien court**. Dans cet exemple, le paramètre affilié `ref=Lea` reste dans l’adresse.
@@ -134,7 +140,7 @@ Videz le champ de recherche. Pour une vente, choisissez une période plus longue
 
 ### « Importer le brouillon local » n’apparaît pas
 
-Enregistrez d’abord une annonce depuis l’accueil, dans le même navigateur.
+Enregistrez d’abord une annonce depuis l’accueil, dans le même navigateur. Il faut aussi un jour libre dans le Créateur de publicités.
 
 ## Obtenir de l’aide
 
