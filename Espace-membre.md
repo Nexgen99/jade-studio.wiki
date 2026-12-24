@@ -43,6 +43,20 @@ Organisez votre travail en liste, en Kanban ou dans un calendrier. Cliquez sur �
 
 Choisissez un jour, cliquez sur « Ajouter », puis indiquez la date, l’heure, l’activité et des notes au besoin.
 
+### Heures de publication Facebook
+
+La grille de la semaine sert à noter quand vous comptez publier.
+
+![Schéma de la grille avec quatre compteurs, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
+
+- **Première heure** : tapez 4 chiffres dans la case du jour, par exemple `0900` pour 09:00. Elle est enregistrée automatiquement pour cette date. Videz la case pour l’effacer.
+- **Trois heures suivantes** : elles sont calculées toutes les 45 minutes, grisées et non modifiables. Le **+1** indique une heure qui tombe le lendemain.
+- **Nombre d’action** : quatre compteurs à remplir vous-même, à 39, 0, 0 et 0 au départ. Ils sont enregistrés dans votre compte et restent les mêmes d’une semaine à l’autre.
+
+Jade Studio ne publie rien sur Facebook à ces heures.
+
+### Activités et agenda
+
 - L’agenda affiche aussi les publications datées, sauf celles à l’état « Ignorée », et les tâches non terminées qui ont une échéance.
 - L’heure inscrite n’est pas convertie si vous changez de fuseau horaire.
 - Une activité n’a pas de rappel. Une [[tâche|Mes-taches]] peut en afficher un dans Jade Studio.

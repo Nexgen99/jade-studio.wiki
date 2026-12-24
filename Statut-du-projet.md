@@ -22,7 +22,7 @@ Cette page distingue ce qui est utilisable, ce qui sert d’aperçu et ce qui n�
 | --- | --- |
 | Outils publics | Liens UTM, annonce et simulation de commissions, sans compte |
 | Compte | Inscription, confirmation par courriel, connexion et réinitialisation du mot de passe |
-| Espace personnel | Tableau de bord, [tâches avec rappels et automatisations facultatives](Mes-taches), horaire, menu personnalisable et répertoire réservé aux administrateurs |
+| Espace personnel | Tableau de bord, [tâches avec rappels et automatisations facultatives](Mes-taches), [horaire avec heures de publication par jour](Espace-membre#horaire), menu personnalisable et répertoire réservé aux administrateurs |
 | Marketing | [Publicités de la semaine avec image, texte et profil par jour](Marketing), planification, tags, liens UTM, codes QR et suivi des clics par lien court |
 | Communication | Messages, invitations, commentaires et carnet d’entraide, pour un usage privé |
 | Vente et affiliation | Fiches produits, ventes et affiliés saisis à la main, simulations de commissions |

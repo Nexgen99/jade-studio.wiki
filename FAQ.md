@@ -42,6 +42,12 @@ Dans **Mes tâches**, choisissez la vue Liste, Kanban ou Calendrier. Glissez une
 
 ![Schéma de la vue Kanban avec les compteurs, l’objectif quotidien et quatre colonnes de tâches fictives](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-taches.svg)
 
+### Comment noter mes heures de publication Facebook ?
+
+Dans **Horaire**, tapez la première heure du jour en 4 chiffres, par exemple `0900`. Elle est enregistrée automatiquement pour cette date. Les trois heures suivantes s’affichent en gris, toutes les 45 minutes, et ne se modifient pas. Le **+1** indique le lendemain. La publication reste manuelle. Consultez le guide [[Espace membre|Espace-membre]].
+
+![Schéma de la grille avec quatre compteurs, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
+
 ### Comment réutiliser un produit ?
 
 Enregistrez votre produit, puis ouvrez **Créateur de publicités** ou **Plans de rémunération** au bas de sa fiche pour reprendre ses renseignements.
