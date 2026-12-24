@@ -44,9 +44,13 @@ Dans **Mes tâches**, choisissez la vue Liste, Kanban ou Calendrier. Glissez une
 
 ### Comment noter mes heures de publication Facebook ?
 
-Dans **Horaire**, tapez la première heure du jour en 4 chiffres, par exemple `0900`. Elle est enregistrée automatiquement pour cette date. Les trois heures suivantes s’affichent en gris, toutes les 45 minutes, et ne se modifient pas. Le **+1** indique le lendemain. La publication reste manuelle. Consultez le guide [[Espace membre|Espace-membre]].
+Dans **Horaire**, tapez la première heure du jour en 4 chiffres, par exemple `0900`. Elle est enregistrée automatiquement pour cette date. Les trois heures suivantes s’affichent en gris, toutes les 45 minutes, et ne se modifient pas. Les repères à gauche indiquent l’écart avec la première heure. Le **+1** indique le lendemain. Le jour sélectionné a un en-tête vert. La publication reste manuelle. Consultez le guide [[Espace membre|Espace-membre]].
 
-![Schéma de la grille avec quatre compteurs, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
+![Schéma de la grille avec les intervalles à gauche, le mercredi sélectionné, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
+
+### Où est passée la liste des activités de l’Horaire ?
+
+La carte avec la recherche et le bouton « Ajouter » a été retirée, mais vos activités sont conservées. Choisissez un jour dans la grille pour les voir et les modifier. Pour en ajouter une, cliquez sur « Planifier une activité » dans le tableau de bord. L’Horaire n’offre plus de bouton pour les supprimer.
 
 ### Comment réutiliser un produit ?
 

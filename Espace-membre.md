@@ -18,7 +18,7 @@ Le menu du compte affiche **Administration** uniquement pour les administrateurs
 
 - **Trouver un outil** : appuyez sur <kbd>Ctrl</kbd> + <kbd>K</kbd>, ou <kbd>⌘</kbd> + <kbd>K</kbd> sur Mac, et tapez son nom.
 - **Réorganiser le menu** : cliquez sur « Personnaliser le menu », glissez les cartes ou utilisez <kbd>↑</kbd> et <kbd>↓</kbd>, puis enregistrez. « Rétablir l’ordre initial » ramène la disposition de départ. Cliquez sur le titre d’une section pour la réduire. Ces choix restent dans le navigateur utilisé.
-- **Retrouver un élément** : utilisez le champ « Rechercher… » de l’outil. Le Créateur de publicités n’en a pas, car il affiche toute la semaine.
+- **Retrouver un élément** : utilisez le champ « Rechercher… » de l’outil. Le Créateur de publicités et l’Horaire n’en ont pas, car ils affichent la semaine.
 - **Enregistrer** : cliquez sur « Enregistrer » et attendez le message « Enregistré ». Cocher une tâche enregistre directement.
 - **Supprimer** : une confirmation est demandée. L’interface ne permet pas de restaurer un élément supprimé.
 
@@ -41,22 +41,26 @@ Organisez votre travail en liste, en Kanban ou dans un calendrier. Cliquez sur �
 
 ## Horaire
 
-Choisissez un jour, cliquez sur « Ajouter », puis indiquez la date, l’heure, l’activité et des notes au besoin.
+L’Horaire présente une semaine à la fois, du lundi au dimanche. Choisissez un jour dans la grille pour voir ce qui est prévu dessous. Son en-tête devient vert.
 
 ### Heures de publication Facebook
 
 La grille de la semaine sert à noter quand vous comptez publier.
 
-![Schéma de la grille avec quatre compteurs, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
+![Schéma de la grille avec les intervalles à gauche, le mercredi sélectionné, les premières heures saisies et les heures suivantes grisées](https://raw.githubusercontent.com/Nexgen99/jade-studio/dev/docs/faq-horaire.svg)
 
 - **Première heure** : tapez 4 chiffres dans la case du jour, par exemple `0900` pour 09:00. Elle est enregistrée automatiquement pour cette date. Videz la case pour l’effacer.
 - **Trois heures suivantes** : elles sont calculées toutes les 45 minutes, grisées et non modifiables. Le **+1** indique une heure qui tombe le lendemain.
-- **Nombre d’action** : quatre compteurs à remplir vous-même, à 39, 0, 0 et 0 au départ. Ils sont enregistrés dans votre compte et restent les mêmes d’une semaine à l’autre.
+- **Repères** : la colonne de gauche affiche l’écart avec la première heure, soit + 45 min, + 1 h 30 et + 2 h 15. Elle reste visible quand vous faites défiler la grille sur un petit écran.
+- **Nombre d’actions** : quatre compteurs à remplir vous-même, à 39, 0, 0 et 0 au départ. Ils sont enregistrés dans votre compte et restent les mêmes d’une semaine à l’autre.
 
 Jade Studio ne publie rien sur Facebook à ces heures.
 
 ### Activités et agenda
 
+- **Ajouter** : ouvrez le tableau de bord et cliquez sur « Planifier une activité ». Indiquez la date, l’heure, l’activité et des notes au besoin.
+- **Modifier** : dans l’Horaire, choisissez le jour, puis cliquez sur l’activité.
+- La carte du bas, avec la recherche, la liste et le bouton « Ajouter », a été retirée. Les activités déjà enregistrées sont conservées. L’Horaire n’offre plus de bouton pour les supprimer.
 - L’agenda affiche aussi les publications datées, sauf celles à l’état « Ignorée », et les tâches non terminées qui ont une échéance.
 - L’heure inscrite n’est pas convertie si vous changez de fuseau horaire.
 - Une activité n’a pas de rappel. Une [[tâche|Mes-taches]] peut en afficher un dans Jade Studio.
